@@ -6,7 +6,6 @@ A Django-based Sticky Notes web application with Docker containerization and Sph
 
 - `sticky_notes_project/` - the Django project
 - `capstone.txt` - public GitHub repository link
-- `git_commands.txt` - Git command guide for creating the required history locally
 
 ## Local setup
 
