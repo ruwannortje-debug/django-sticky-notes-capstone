@@ -1,1 +1,1 @@
-https://github.com/ruwannortje-debug/Capstone_Project_Sticky_Notes
+https://github.com/ruwannortje-debug/django-sticky-notes-capstone
